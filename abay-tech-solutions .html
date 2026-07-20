@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abay Computer & Tech Solutions - Premium Electronics in Ethiopia</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Authorized dealer of HP, Dell, Lenovo computers, printers, and accessories. Wholesale prices available in Addis Ababa, Ethiopia.">
+    <meta name="keywords" content="computers ethiopia, printers addis ababa, tech store ethiopia, wholesale electronics, laptops ethiopia">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0B3D91',
+                        secondary: '#FFFFFF',
+                        accent: '#D4AF37',
+                        'primary-dark': '#0A2F6E',
+                        'accent-light': '#E5C76B',
+                    },
+                    fontFamily: {
+                        sans: ['Segoe UI', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        /* Smooth transitions */
+        .card {
+            transition: all 0.3s ease-in-out;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(11, 61, 145, 0.15);
+        }
+        
+        .btn-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-hover:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Product image styling */
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            background: linear-gradient(135deg, #f0f4ff 0%, #e8eeff 100%);
+            padding: 20px;
+        }
+        
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        /* Stagger children animations */
+        .stagger-animation > * {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        .stagger-animation > *:nth-child(1) { animation-delay: 0.1s; }
+        .stagger-animation > *:nth-child(2) { animation-delay: 0.2s; }
+        .stagger-animation > *:nth-child(3) { animation-delay: 0.3s; }
+        .stagger-animation > *:nth-child(4) { animation-delay: 0.4s; }
+        .stagger-animation > *:nth-child(5) { animation-delay: 0.5s; }
+        .stagger-animation > *:nth-child(6) { animation-delay: 0.6s; }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #0B3D91;
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+        
+        /* Mobile menu */
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.open {
+            max-height: 500px;
+        }
+        
+        /* Image hover zoom */
+        .image-zoom {
+            transition: transform 0.5s ease;
+        }
+        
+        .card:hover .image-zoom {
+            transform: scale(1.1);
+        }
+        
+        /* Image container */
+        .image-container {
+            overflow: hidden;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="bg-primary text-white shadow-lg sticky top-0 z-50" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="#home" class="text-2xl md:text-3xl font-bold">
+                        <span class="text-accent">Abay</span> 
+                        <span class="hidden sm:inline">Computer & Tech Solutions</span>
+                        <span class="sm:hidden">Tech</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-accent transition-colors duration-300 font-medium">Home</a>
+                    <a href="#categories" class="hover:text-accent transition-colors duration-300 font-medium">Categories</a>
+                    <a href="#products" class="hover:text-accent transition-colors duration-300 font-medium">Products</a>
+                    <a href="#wholesale" class="hover:text-accent transition-colors duration-300 font-medium">Wholesale</a>
+                    <a href="#contact" class="hover:text-accent transition-colors duration-300 font-medium">Contact</a>
+                </div>
+                
+                <!-- Desktop CTA -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <div class="relative">
+                        <input 
+                            type="text" 
+                            placeholder="Search products..." 
+                            class="pl-10 pr-4 py-2 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-accent"
+                            id="searchInput"
+                        >
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                    <a href="https://wa.me/251940599595" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full flex items-center space-x-2 btn-hover">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu md:hidden">
+                <div class="py-4 space-y-3">
+                    <input 
+                        type="text" 
+                        placeholder="Search products..." 
+                        class="w-full pl-10 pr-4 py-2 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-accent mb-3"
+                    >
+                    <a href="#home" class="block hover:text-accent transition-colors py-2">Home</a>
+                    <a href="#categories" class="block hover:text-accent transition-colors py-2">Categories</a>
+                    <a href="#products" class="block hover:text-accent transition-colors py-2">Products</a>
+                    <a href="#wholesale" class="block hover:text-accent transition-colors py-2">Wholesale</a>
+                    <a href="#contact" class="block hover:text-accent transition-colors py-2">Contact</a>
+                    <a href="https://wa.me/251940599595" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="block bg-green-500 text-white px-4 py-2 rounded-full text-center">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="relative bg-gradient-to-r from-primary to-blue-800 text-white min-h-screen flex items-center">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <!-- Hero Background Image -->
+        <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?w=1920&q=80" 
+             alt="Tech Store" 
+             class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-20">
+            <div class="max-w-3xl animate-fade-in-up">
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                    Premium Tech Solutions for <span class="text-accent">Ethiopia</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-200">
+                    Authorized Dealer of HP, Dell, Lenovo & More. Wholesale prices for businesses and resellers.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#products" 
+                       class="bg-accent text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-light transition-all btn-hover text-center">
+                        Shop Now
+                    </a>
+                    <a href="tel:0940599595" 
+                       class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-primary transition-all btn-hover text-center">
+                        <i class="fas fa-phone mr-2"></i> Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#trust" class="text-white text-4xl">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== TRUST BADGES ========== -->
+    <section id="trust" class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 stagger-animation">
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-check text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2">Genuine Products</h3>
+                    <p class="text-gray-600">100% authentic products with manufacturer warranty</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tags text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2">Wholesale Prices</h3>
+                    <p class="text-gray-600">Competitive pricing for bulk and retail orders</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shipping-fast text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2">Fast Delivery</h3>
+                    <p class="text-gray-600">Quick delivery across Addis Ababa and Ethiopia</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-headset text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-2">After Sales Support</h3>
+                    <p class="text-gray-600">Dedicated technical support and service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CATEGORIES SECTION ========== -->
+    <section id="categories" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-primary mb-4">Our Categories</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Explore our wide range of premium tech products for personal and business use</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-animation">
+                <!-- Printers -->
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="filterProducts('Printers')">
+                    <div class="image-container h-48">
+                        <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=600&q=80" 
+                             alt="Printers" 
+                             class="w-full h-full object-cover image-zoom">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Printers</h3>
+                        <p class="text-gray-600">HP, Canon, Epson printers</p>
+                        <span class="inline-block mt-3 text-accent font-semibold">View Products →</span>
+                    </div>
+                </div>
+                
+                <!-- Desktops -->
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="filterProducts('Desktops')">
+                    <div class="image-container h-48">
+                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600&q=80" 
+                             alt="Desktops" 
+                             class="w-full h-full object-cover image-zoom">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Desktops</h3>
+                        <p class="text-gray-600">HP, Dell, Lenovo computers</p>
+                        <span class="inline-block mt-3 text-accent font-semibold">View Products →</span>
+                    </div>
+                </div>
+                
+                <!-- Laptops -->
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="filterProducts('Laptops')">
+                    <div class="image-container h-48">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80" 
+                             alt="Laptops" 
+                             class="w-full h-full object-cover image-zoom">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Laptops</h3>
+                        <p class="text-gray-600">Business & personal laptops</p>
+                        <span class="inline-block mt-3 text-accent font-semibold">View Products →</span>
+                    </div>
+                </div>
+                
+                <!-- Accessories -->
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="filterProducts('Accessories')">
+                    <div class="image-container h-48">
+                        <img src="https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?w=600&q=80" 
+                             alt="Accessories" 
+                             class="w-full h-full object-cover image-zoom">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Accessories</h3>
+                        <p class="text-gray-600">Keyboards, mice, monitors</p>
+                        <span class="inline-block mt-3 text-accent font-semibold">View Products →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURED PRODUCTS ========== -->
+    <section id="products" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-primary mb-4">Featured Products</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Check out our most popular products with the best prices in Ethiopia</p>
+            
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-4 mb-8" id="filterButtons">
+                <button onclick="filterProducts('All')" class="filter-btn bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-primary-dark transition-all">
+                    All Products
+                </button>
+                <button onclick="filterProducts('Printers')" class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
+                    Printers
+                </button>
+                <button onclick="filterProducts('Desktops')" class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
+                    Desktops
+                </button>
+                <button onclick="filterProducts('Laptops')" class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
+                    Laptops
+                </button>
+                <button onclick="filterProducts('Accessories')" class="filter-btn bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
+                    Accessories
+                </button>
+            </div>
+            
+            <!-- Products Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-animation" id="productsGrid">
+                <!-- Products will be rendered by JavaScript -->
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button id="loadMoreBtn" class="bg-accent text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-light transition-all btn-hover">
+                    Load More Products
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHOLESALE SECTION ========== -->
+    <section id="wholesale" class="py-16 bg-gradient-to-r from-primary to-blue-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Wholesale Stock Available</h2>
+                    <p class="text-xl mb-6 text-gray-200">
+                        Bulk orders for businesses, resellers, schools, and government institutions.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-2xl mr-3"></i>
+                            <span>Competitive wholesale pricing</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-2xl mr-3"></i>
+                            <span>Bulk discounts available</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-2xl mr-3"></i>
+                            <span>Fast nationwide delivery</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent text-2xl mr-3"></i>
+                            <span>Dedicated account manager</span>
+                        </li>
+                    </ul>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <a href="tel:0940599595" 
+                           class="inline-block bg-accent text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-light transition-all btn-hover text-center">
+                            <i class="fas fa-phone mr-2"></i> Call for Bulk Prices
+                        </a>
+                        <a href="https://wa.me/251940599595" 
+                           target="_blank"
+                           class="inline-block bg-green-500 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-600 transition-all btn-hover text-center">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Wholesale Image -->
+                <div class="hidden md:block">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&q=80" 
+                         alt="Wholesale Products" 
+                         class="rounded-xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-primary mb-12">Why Choose Abay Tech?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80" 
+                         alt="Professional Team" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Established Business</h3>
+                        <p class="text-gray-600">Trusted technology partner in Addis Ababa with years of experience serving Ethiopian businesses.</p>
+                    </div>
+                </div>
+                
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80" 
+                         alt="Authorized Dealer" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Authorized Dealer</h3>
+                        <p class="text-gray-600">Official authorized dealer for HP, Dell, Lenovo, Canon, Epson and other leading brands.</p>
+                    </div>
+                </div>
+                
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" 
+                         alt="Customer Service" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-3">Customer First</h3>
+                        <p class="text-gray-600">Dedicated to providing the best products, prices, and after-sales support to our customers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-primary mb-4">Contact Us</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Get in touch with us for inquiries, orders, or technical support</p>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-14 h-14 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-map-marker-alt text-2xl text-accent"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Our Location</h3>
+                            <p class="text-gray-600">
+                                Laghar ORDA Building, 2nd Floor<br>
+                                Office No. 205<br>
+                                Addis Ababa, Ethiopia
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-14 h-14 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-phone text-2xl text-accent"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Phone</h3>
+                            <p class="text-gray-600">
+                                <a href="tel:0940599595" class="hover:text-primary transition-colors">0940 599 595</a><br>
+                                <a href="tel:0944991188" class="hover:text-primary transition-colors">0944 991 188</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-14 h-14 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-envelope text-2xl text-accent"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Email</h3>
+                            <p class="text-gray-600">
+                                <a href="mailto:sales@abaytechsolutions.com" class="hover:text-primary transition-colors">sales@abaytechsolutions.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-14 h-14 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-clock text-2xl text-accent"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary mb-2">Business Hours</h3>
+                            <p class="text-gray-600">Monday - Saturday: 8:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <a href="tel:0940599595" 
+                           class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-primary-dark transition-all btn-hover">
+                            <i class="fas fa-phone mr-2"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/251940599595" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center bg-green-500 text-white px-6 py-3 rounded-lg font-bold hover:bg-green-600 transition-all btn-hover">
+                            <i class="fab fa-whatsapp text-xl mr-2"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact Image -->
+                <div class="hidden lg:block">
+                    <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=600&q=80" 
+                         alt="Contact Us" 
+                         class="rounded-xl shadow-lg w-full h-full object-cover">
+                </div>
+            </div>
+            
+            <!-- Google Maps Embed -->
+            <div class="mt-12 rounded-xl overflow-hidden shadow-lg">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.576123456789!2d38.7871234!3d9.0101234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85b123456789%3A0x1234567890abcdef!2sLaghar%2C%20Addis%20Ababa!5e0!3m2!1sen!2set!4v1234567890" 
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">
+                        <span class="text-accent">Abay</span> Tech Solutions
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Your trusted partner for premium computer and tech solutions in Ethiopia. Authorized dealer of leading brands.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-accent transition-colors text-2xl">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-accent transition-colors text-2xl">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-accent transition-colors text-2xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-accent transition-colors text-2xl">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-accent">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-white transition-colors">Categories</a></li>
+                        <li><a href="#products" class="text-gray-400 hover:text-white transition-colors">Products</a></li>
+                        <li><a href="#wholesale" class="text-gray-400 hover:text-white transition-colors">Wholesale</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Categories -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-accent">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#categories" class="text-gray-400 hover:text-white transition-colors">Printers</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-white transition-colors">Desktop Computers</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-white transition-colors">Laptops</a></li>
+                        <li><a href="#categories" class="text-gray-400 hover:text-white transition-colors">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-accent">Contact Info</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt text-accent mt-1"></i>
+                            <span class="text-gray-400">Laghar ORDA Building, 2nd Floor, Office No. 205, Addis Ababa, Ethiopia</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-phone text-accent mt-1"></i>
+                            <div class="text-gray-400">
+                                <a href="tel:0940599595" class="hover:text-white transition-colors">0940 599 595</a><br>
+                                <a href="tel:0944991188" class="hover:text-white transition-colors">0944 991 188</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-envelope text-accent mt-1"></i>
+                            <a href="mailto:sales@abaytechsolutions.com" class="text-gray-400 hover:text-white transition-colors">sales@abaytechsolutions.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; 2024 Abay Computer & Tech Solutions. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
+    <a href="https://wa.me/251940599595" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition-all z-50 animate-bounce"
+       title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // Product Data with Real Images
+        const products = [
+            {
+                id: 1,
+                name: "HP LaserJet Pro M404dn",
+                category: "Printers",
+                description: "Professional monochrome laser printer with automatic duplex printing",
+                features: ["Print speed: 38 ppm", "Automatic duplex printing", "Network ready", "350-sheet input capacity"],
+                price: 45000,
+                image: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=600&q=80"
+            },
+            {
+                id: 2,
+                name: "Dell OptiPlex 7090",
+                category: "Desktops",
+                description: "High-performance business desktop for professional environments",
+                features: ["Intel Core i7-11700", "16GB DDR4 RAM", "512GB NVMe SSD", "Windows 11 Pro"],
+                price: 85000,
+                image: "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600&q=80"
+            },
+            {
+                id: 3,
+                name: "HP EliteBook 840 G8",
+                category: "Laptops",
+                description: "Premium business laptop with enterprise-grade security",
+                features: ["Intel Core i7-1165G7", "16GB RAM", "512GB SSD", "14\" FHD Display"],
+                price: 120000,
+                image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80"
+            },
+            {
+                id: 4,
+                name: "Canon PIXMA G3411",
+                category: "Printers",
+                description: "All-in-one ink tank printer for home and small office",
+                features: ["Print, Scan, Copy", "WiFi connectivity", "Low cost per page", "High yield ink bottles"],
+                price: 25000,
+                image: "https://images.unsplash.com/photo-1563986768609-322da13575f2?w=600&q=80"
+            },
+            {
+                id: 5,
+                name: "Lenovo ThinkCentre M720q",
+                category: "Desktops",
+                description: "Compact desktop for space-saving workspaces",
+                features: ["Intel Core i5-9500T", "8GB DDR4 RAM", "256GB SSD", "Tiny form factor"],
+                price: 55000,
+                image: "https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=600&q=80"
+            },
+            {
+                id: 6,
+                name: "Dell Latitude 5520",
+                category: "Laptops",
+                description: "Durable business laptop with all-day battery life",
+                features: ["Intel Core i5-1145G7", "8GB RAM", "256GB SSD", "15.6\" FHD Display"],
+                price: 95000,
+                image: "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=600&q=80"
+            },
+            {
+                id: 7,
+                name: "Logitech MK270 Wireless Combo",
+                category: "Accessories",
+                description: "Wireless keyboard and mouse combo for everyday use",
+                features: ["2.4GHz wireless", "Long battery life", "Spill-resistant design", "Plug and play"],
+                price: 3500,
+                image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&q=80"
+            },
+            {
+                id: 8,
+                name: "HP 27f 27-inch Monitor",
+                category: "Accessories",
+                description: "Full HD IPS monitor with ultra-slim design",
+                features: ["27\" Full HD (1920x1080)", "IPS Panel", "AMD FreeSync", "HDMI & VGA"],
+                price: 28000,
+                image: "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&q=80"
+            },
+            {
+                id: 9,
+                name: "Epson EcoTank L3250",
+                category: "Printers",
+                description: "Wireless all-in-one ink tank printer",
+                features: ["Print, Scan, Copy", "WiFi Direct", "Borderless printing", "Ultra-low cost per page"],
+                price: 32000,
+                image: "https://images.unsplash.com/photo-1563986768609-322da13575f2?w=600&q=80"
+            }
+        ];
+        
+        let displayedProducts = 6;
+        let currentFilter = 'All';
+        
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('open');
+            const icon = this.querySelector('i');
+            if (mobileMenu.classList.contains('open')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.remove('open');
+                const icon = document.querySelector('#mobileMenuBtn i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+        
+        // Render Products
+        function renderProducts(filter = 'All') {
+            const productsGrid = document.getElementById('productsGrid');
+            currentFilter = filter;
+            displayedProducts = 6;
+            
+            let filteredProducts = filter === 'All' 
+                ? products 
+                : products.filter(p => p.category === filter);
+            
+            const productsToShow = filteredProducts.slice(0, displayedProducts);
+            
+            productsGrid.innerHTML = productsToShow.map(product => `
+                <div class="card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="image-container h-64 bg-gray-100">
+                        <img src="${product.image}" 
+                             alt="${product.name}" 
+                             class="w-full h-full object-cover image-zoom"
+                             onerror="this.src='https://via.placeholder.com/600x400/0B3D91/D4AF37?text=${encodeURIComponent(product.name)}'">
+                        <span class="absolute top-4 left-4 bg-accent text-primary px-3 py-1 rounded-full text-sm font-bold">
+                            ${product.category}
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">${product.name}</h3>
+                        <p class="text-gray-600 mb-4">${product.description}</p>
+                        <ul class="space-y-2 mb-4">
+                            ${product.features.slice(0, 3).map(feature => `
+                                <li class="flex items-start text-sm text-gray-600">
+                                    <i class="fas fa-check-circle text-accent mt-1 mr-2 flex-shrink-0"></i>
+                                    ${feature}
+                                </li>
+                            `).join('')}
+                        </ul>
+                        ${product.price ? `
+                            <div class="text-2xl font-bold text-primary mb-4">
+                                ETB ${product.price.toLocaleString()}
+                            </div>
+                        ` : ''}
+                        <div class="flex space-x-3">
+                            <a href="https://wa.me/251940599595?text=${encodeURIComponent(`Hi! I'm interested in ${product.name}. Is it available?`)}" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="flex-1 bg-green-500 text-white text-center py-3 rounded-lg hover:bg-green-600 transition-colors">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+            
+            // Update Load More button visibility
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+            if (filteredProducts.length <= displayedProducts) {
+                loadMoreBtn.style.display = 'none';
+            } else {
+                loadMoreBtn.style.display = 'inline-block';
+            }
+            
+            // Update filter buttons
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+                if (btn.textContent.trim() === filter || (filter === 'All' && btn.textContent.trim() === 'All Products')) {
+                    btn.classList.remove('bg-gray-200', 'text-gray-700');
+                    btn.classList.add('bg-primary', 'text-white');
+                }
+            });
+        }
+        
+        // Filter products
+        function filterProducts(category) {
+            renderProducts(category);
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // Load More Products
+        document.getElementById('loadMoreBtn').addEventListener('click', function() {
+            displayedProducts += 6;
+            renderProducts(currentFilter);
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+        });
+        
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            if (searchTerm.length > 2) {
+                const filtered = products.filter(p => 
+                    p.name.toLowerCase().includes(searchTerm) || 
+                    p.description.toLowerCase().includes(searchTerm) ||
+                    p.category.toLowerCase().includes(searchTerm)
+                );
+                const productsGrid = document.getElementById('productsGrid');
+                productsGrid.innerHTML = filtered.map(product => `
+                    <div class="card bg-white rounded-xl shadow-lg overflow-hidden">
+                        <div class="image-container h-64 bg-gray-100">
+                            <img src="${product.image}" 
+                                 alt="${product.name}" 
+                                 class="w-full h-full object-cover image-zoom">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">${product.name}</h3>
+                            <p class="text-gray-600 mb-4">${product.description}</p>
+                            ${product.price ? `<div class="text-2xl font-bold text-primary mb-4">ETB ${product.price.toLocaleString()}</div>` : ''}
+                            <a href="https://wa.me/251940599595?text=${encodeURIComponent(`Hi! I'm interested in ${product.name}`)}" 
+                               target="_blank" 
+                               class="block bg-green-500 text-white text-center py-3 rounded-lg hover:bg-green-600">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </a>
+                        </div>
+                    </div>
+                `).join('');
+                document.getElementById('loadMoreBtn').style.display = 'none';
+                document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+            } else if (searchTerm.length === 0) {
+                renderProducts(currentFilter);
+            }
+        });
+        
+        // Handle image loading errors
+        document.addEventListener('error', function(e) {
+            if (e.target.tagName === 'IMG') {
+                e.target.src = 'https://via.placeholder.com/600x400/0B3D91/D4AF37?text=Product+Image';
+            }
+        }, true);
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.boxShadow = 'none';
+            }
+        });
+        
+        // Initialize products on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProducts('All');
+        });
+        
+        // Smooth scroll for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

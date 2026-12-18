@@ -1,0 +1,1215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Addis Fish Game and Accessories | Ethiopia</title>
+
+  <meta name="description" content="Addis Fish Game and Accessories in Ethiopia. Fish game machines, 8-player fish tables, arcade PCB boards, SSD storage, joysticks, buttons, wiring, monitors and spare parts.">
+  <meta name="keywords" content="Addis Fish Game, Fish Game Ethiopia, Fish Game Addis Ababa, Fish Game Machine, 8 Player Fish Game, Arcade Accessories, Fish Game PCB, Joystick, Arcade Buttons, Fish Game Spare Parts">
+  <meta name="author" content="Addis Fish Game and Accessories">
+  <meta name="theme-color" content="#080d18">
+
+  <meta property="og:title" content="Addis Fish Game and Accessories">
+  <meta property="og:description" content="Your trusted source for fish game machines and arcade accessories in Ethiopia.">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --surface2: #152238;
+      --blue: #1689ff;
+      --cyan: #28d7ed;
+      --gold: #e8b95c;
+      --white: #ffffff;
+      --muted: #a7b4c8;
+      --border: rgba(255,255,255,.10);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: #050912;
+      border-bottom: 1px solid var(--border);
+      padding: 9px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    header {
+      background: rgba(8,13,24,.96);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(15px);
+    }
+
+    nav {
+      min-height: 78px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.25;
+    }
+
+    .logo-icon {
+      width: 45px;
+      height: 45px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg,var(--blue),var(--cyan));
+      font-size: 25px;
+    }
+
+    .logo small {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-top: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      list-style: none;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan);
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 21px;
+      border-radius: 9px;
+      background: linear-gradient(135deg,var(--blue),#075bc3);
+      color: white;
+      font-weight: 700;
+      border: 0;
+      transition: .25s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(22,137,255,.25);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 28px;
+    }
+
+    .hero {
+      padding: 85px 0;
+      background:
+        radial-gradient(ellipse at 80% 30%,rgba(22,137,255,.17),transparent 45%),
+        linear-gradient(110deg,#080d18,#101c30);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(38px,5vw,62px);
+      line-height: 1.12;
+      margin-bottom: 23px;
+    }
+
+    h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 540px;
+      margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 13px;
+      flex-wrap: wrap;
+    }
+
+    .hero-image {
+      position: relative;
+      border: 1px solid rgba(40,215,237,.3);
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: 0 20px 70px rgba(0,0,0,.45);
+      min-height: 330px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-label {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      right: 15px;
+      padding: 14px;
+      background: rgba(5,9,18,.88);
+      border-radius: 10px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .hero-label strong {
+      display: block;
+      color: var(--gold);
+    }
+
+    .hero-label small {
+      color: var(--muted);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: #0c1423;
+      padding: 25px 0;
+      text-align: center;
+    }
+
+    .stat strong {
+      color: var(--cyan);
+      font-size: 23px;
+      display: block;
+    }
+
+    .stat span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(27px,4vw,39px);
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .gold {
+      color: var(--gold);
+    }
+
+    .products {
+      background: #0b1220;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .filter {
+      padding: 9px 17px;
+      border-radius: 30px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: var(--surface);
+    }
+
+    .filter.active,
+    .filter:hover {
+      background: var(--blue);
+      color: white;
+      border-color: var(--blue);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 23px;
+    }
+
+    .product-card {
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      background: var(--surface);
+      transition: .3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--blue);
+    }
+
+    .product-photo {
+      height: 225px;
+      background: #17253a;
+      overflow: hidden;
+    }
+
+    .product-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+      transition: .4s;
+    }
+
+    .product-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-info h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .product-info p {
+      color: var(--muted);
+      font-size: 14px;
+      min-height: 65px;
+      margin-bottom: 16px;
+    }
+
+    .product-info .btn {
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .tag {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about-content h2 {
+      font-size: 36px;
+      margin-bottom: 18px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 17px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 25px;
+    }
+
+    .feature {
+      background: var(--surface);
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .feature strong {
+      display: block;
+      color: var(--cyan);
+      margin-bottom: 5px;
+    }
+
+    .feature span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .about-visual {
+      background: linear-gradient(145deg,#142944,#0b1424);
+      padding: 35px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .about-visual .big-fish {
+      font-size: 100px;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .about-visual h3 {
+      text-align: center;
+      color: var(--gold);
+      font-size: 25px;
+    }
+
+    .about-visual p {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .gallery {
+      background: #0b1220;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 15px;
+    }
+
+    .gallery-item {
+      height: 240px;
+      overflow: hidden;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: zoom-in;
+      transition: .4s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .supply {
+      background: linear-gradient(120deg,#10233d,#091323);
+      text-align: center;
+    }
+
+    .supply h2 {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .supply p {
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0 auto 28px;
+    }
+
+    .supply-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .supply-list span {
+      padding: 10px 17px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      font-size: 13px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 30px;
+      border-radius: 15px;
+    }
+
+    .contact-box h3 {
+      color: var(--gold);
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      margin: 18px 0;
+      align-items: center;
+    }
+
+    .contact-icon {
+      background: #19385d;
+      border-radius: 10px;
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+    }
+
+    .contact-item small {
+      color: var(--muted);
+      display: block;
+    }
+
+    .contact-item strong {
+      font-size: 15px;
+    }
+
+    .socials {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .socials a {
+      border: 1px solid var(--border);
+      background: var(--surface2);
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    footer {
+      background: #050912;
+      border-top: 1px solid var(--border);
+      padding: 35px 0;
+      text-align: center;
+    }
+
+    footer p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 200;
+      background: #20c969;
+      color: white;
+      padding: 14px 19px;
+      border-radius: 40px;
+      font-weight: bold;
+      box-shadow: 0 5px 25px rgba(0,0,0,.4);
+    }
+
+    .image-missing {
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(135deg,#17253a,#0c1423);
+    }
+
+    .image-missing::after {
+      content: "Add your product photo here";
+      font-size: 13px;
+    }
+
+    @media(max-width:850px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        right: 0;
+        padding: 25px;
+        background: #0b1220;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-contact {
+        display: none;
+      }
+
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 55px 0;
+      }
+
+      .hero-image img {
+        height: 300px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:550px) {
+      section {
+        padding: 60px 0;
+      }
+
+      .product-grid,
+      .gallery-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .product-photo {
+        height: 230px;
+      }
+
+      .features {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .stats {
+        gap: 8px;
+      }
+
+      .stat strong {
+        font-size: 18px;
+      }
+
+      .stat span {
+        font-size: 11px;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+
+      .gallery-item {
+        height: 250px;
+      }
+
+      .whatsapp-float {
+        right: 12px;
+        bottom: 12px;
+        padding: 12px 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>🇪🇹 Addis Ababa, Ethiopia</span>
+      <span>Fish Game Machines • Accessories • Spare Parts</span>
+    </div>
+  </div>
+
+  <header>
+    <nav class="container">
+      <a href="#home" class="logo">
+        <div class="logo-icon">🐠</div>
+        <div>
+          ADDIS FISH GAME
+          <small>AND ACCESSORIES</small>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="btn nav-contact" href="https://wa.me/251923288359">
+        WhatsApp Us
+      </a>
+
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div>
+          <div class="eyebrow">Your Arcade Business Partner in Ethiopia</div>
+
+          <h1>
+            Your Trusted Source for
+            <span>Fish Game Machines</span>
+            & Accessories
+          </h1>
+
+          <p>
+            Looking to start or upgrade your Fish Game business?
+            We supply fish game tables, arcade accessories,
+            spare parts and essential equipment in Ethiopia.
+            የFish Game መሳሪያዎችንና መለዋወጫዎችን በአንድ ቦታ ያግኙ።
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn" href="#products">Explore Products →</a>
+            <a class="btn btn-outline" href="https://wa.me/251923288359">
+              Contact Us
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/fish-table-black-marble.jpg"
+               alt="Fish game arcade table"
+               onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+
+          <div class="hero-label">
+            <strong>ADDIS FISH GAME & ACCESSORIES</strong>
+            <small>Machines • Accessories • Spare Parts</small>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="container" style="display:contents">
+        <div class="stat">
+          <strong>8 PLAYER</strong>
+          <span>Fish Game Tables</span>
+        </div>
+        <div class="stat">
+          <strong>ALL IN ONE</strong>
+          <span>Accessories & Parts</span>
+        </div>
+        <div class="stat">
+          <strong>ETHIOPIA</strong>
+          <span>Serving Our Customers</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Our Products</div>
+          <h2>Explore Our <span class="gold">Products</span></h2>
+          <p>
+            Everything you need for your Fish Game setup,
+            replacement and upgrade.
+          </p>
+        </div>
+
+        <div class="filters">
+          <button class="filter active" onclick="filterProducts('all',this)">All Products</button>
+          <button class="filter" onclick="filterProducts('tables',this)">Fish Game Tables</button>
+          <button class="filter" onclick="filterProducts('controls',this)">Buttons & Controls</button>
+          <button class="filter" onclick="filterProducts('parts',this)">Spare Parts</button>
+        </div>
+
+        <div class="product-grid">
+
+          <article class="product-card" data-category="tables">
+            <div class="product-photo">
+              <img src="images/fish-table-black-marble.jpg"
+                   alt="Black marble fish game table"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Fish Game Machines</span>
+              <h3>8-Player Fish Game Table</h3>
+              <p>Professional rectangular fish game table for multiple players.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20am%20interested%20in%20the%208-player%20Fish%20Game%20table.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tables">
+            <div class="product-photo">
+              <img src="images/fish-table-2.jpg"
+                   alt="Fish game table model two"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Fish Game Machines</span>
+              <h3>Fish Game Table Model 2</h3>
+              <p>Another table design for arcade entertainment businesses.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20want%20information%20about%20Fish%20Game%20tables.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tables">
+            <div class="product-photo">
+              <img src="images/fish-table-3.jpg"
+                   alt="Fish game table model three"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Fish Game Machines</span>
+              <h3>Fish Game Table Model 3</h3>
+              <p>Explore another available table style and configuration.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20please%20show%20me%20your%20available%20Fish%20Game%20tables.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="controls">
+            <div class="product-photo">
+              <img src="images/joystick-buttons.jpg"
+                   alt="Arcade joystick and buttons"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Player Controls</span>
+              <h3>Joystick & Buttons</h3>
+              <p>Arcade player controls, joysticks and replacement buttons.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20need%20Fish%20Game%20joysticks%20and%20buttons.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="controls">
+            <div class="product-photo">
+              <img src="images/shoot-enhance-buttons.jpg"
+                   alt="Shoot and enhance arcade buttons"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Arcade Controls</span>
+              <h3>Shoot & Enhance Buttons</h3>
+              <p>Replacement shoot, enhance and other player control buttons.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20need%20Fish%20Game%20shoot%20and%20enhance%20buttons.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="parts">
+            <div class="product-photo">
+              <img src="images/pcb-board.jpg"
+                   alt="Fish game arcade PCB board"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Electronic Parts</span>
+              <h3>Fish Game PCB Boards</h3>
+              <p>Arcade game boards and replacement electronic components.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20am%20looking%20for%20Fish%20Game%20PCB%20boards.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="parts">
+            <div class="product-photo">
+              <img src="images/ssd-storage.jpg"
+                   alt="SSD storage"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Storage</span>
+              <h3>SSD Storage</h3>
+              <p>Storage solutions for compatible fish game systems.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20need%20SSD%20storage%20for%20Fish%20Game.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="parts">
+            <div class="product-photo">
+              <img src="images/wiring-harness.jpg"
+                   alt="Arcade wiring harness"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Accessories</span>
+              <h3>Wiring & Harness</h3>
+              <p>Arcade wiring, connection harnesses and replacement cables.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20need%20Fish%20Game%20wiring%20and%20harnesses.">Request Price</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="parts">
+            <div class="product-photo">
+              <img src="images/monitor.jpg"
+                   alt="Arcade game monitor"
+                   onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+            </div>
+            <div class="product-info">
+              <span class="tag">Display Equipment</span>
+              <h3>Monitors & Displays</h3>
+              <p>Display equipment for compatible fish game machines.</p>
+              <a class="btn" href="https://wa.me/251923288359?text=Hello%2C%20I%20am%20looking%20for%20Fish%20Game%20monitors.">Request Price</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container about-grid">
+
+        <div class="about-content">
+          <div class="eyebrow">Who We Are</div>
+          <h2>Your Partner in the <span class="gold">Fish Game Business</span></h2>
+
+          <p>
+            Addis Fish Game and Accessories is focused on supplying
+            fish game machines, arcade accessories and spare parts
+            to customers in Ethiopia.
+          </p>
+
+          <p>
+            Whether you are starting a new arcade business,
+            replacing components or upgrading an existing machine,
+            contact us to discuss your requirements.
+          </p>
+
+          <p>
+            የFish Game ቢዝነስዎን ለመጀመር፣ ለማሳደግ ወይም
+            መለዋወጫ ለመቀየር ያግኙን።
+          </p>
+
+          <div class="features">
+            <div class="feature">
+              <strong>🐠 Fish Game Tables</strong>
+              <span>Different table models</span>
+            </div>
+            <div class="feature">
+              <strong>🎮 Arcade Controls</strong>
+              <span>Buttons and joysticks</span>
+            </div>
+            <div class="feature">
+              <strong>⚙ Spare Parts</strong>
+              <span>Boards, SSD and wiring</span>
+            </div>
+            <div class="feature">
+              <strong>🤝 Customer Support</strong>
+              <span>Contact us for assistance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="big-fish">🐠🎮</div>
+          <h3>START YOUR FISH GAME BUSINESS</h3>
+          <p>
+            አሁኑኑ ይጠይቁን። ለቢዝነስዎ የሚፈልጉትን
+            የFish Game መሳሪያዎች ያግኙ።
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Our Collection</div>
+          <h2>Product <span class="gold">Gallery</span></h2>
+          <p>See our fish game tables, arcade accessories and equipment.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="images/fish-table-black-marble.jpg" alt="Black marble fish table"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+          </div>
+          <div class="gallery-item">
+            <img src="images/fish-table-2.jpg" alt="Fish game table"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+          </div>
+          <div class="gallery-item">
+            <img src="images/joystick-buttons.jpg" alt="Joystick and buttons"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+          </div>
+          <div class="gallery-item">
+            <img src="images/pcb-board.jpg" alt="PCB board"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+          </div>
+          <div class="gallery-item">
+            <img src="images/ssd-storage.jpg" alt="SSD storage"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+          </div>
+          <div class="gallery-item">
+            <img src="images/wiring-harness.jpg" alt="Arcade wiring"
+              onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPLY -->
+    <section class="supply">
+      <div class="container">
+        <div class="eyebrow">We Also Supply</div>
+        <h2>Everything Your Machine Needs</h2>
+        <p>
+          Looking for a particular fish game component?
+          Contact us and tell us what you need.
+          We can discuss availability and compatible parts.
+        </p>
+
+        <div class="supply-list">
+          <span>Fish Game Machines</span>
+          <span>PCB Boards</span>
+          <span>SSD Storage</span>
+          <span>Joysticks</span>
+          <span>Arcade Buttons</span>
+          <span>Wiring Harnesses</span>
+          <span>Monitors</span>
+          <span>Other Spare Parts</span>
+        </div>
+
+        <a href="https://wa.me/251923288359" class="btn">
+          Ask About Availability →
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Get In Touch</div>
+          <h2>Contact <span class="gold">Our Team</span></h2>
+          <p>
+            Ready to buy a machine or looking for accessories?
+            Send us a message today.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-box">
+            <h3>Business Contact</h3>
+
+            <a class="contact-item" href="tel:+251923288359">
+              <div class="contact-icon">📞</div>
+              <div>
+                <small>Primary Phone</small>
+                <strong>0923 28 83 59</strong>
+              </div>
+            </a>
+
+            <a class="contact-item" href="tel:+251944991188">
+              <div class="contact-icon">📱</div>
+              <div>
+                <small>Additional Phone</small>
+                <strong>0944 99 11 88</strong>
+              </div>
+            </a>
+
+            <a class="contact-item" href="https://wa.me/251923288359">
+              <div class="contact-icon">💬</div>
+              <div>
+                <small>WhatsApp</small>
+                <strong>Chat With Us</strong>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <small>Location</small>
+                <strong>Addis Ababa, Ethiopia</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <h3>Connect With Us Online</h3>
+            <p style="color:var(--muted)">
+              Follow our business for product updates,
+              new arrivals and fish game equipment.
+            </p>
+
+            <div class="socials">
+              <a href="https://t.me/addisfishgame" target="_blank" rel="noopener">Telegram</a>
+              <a href="https://www.tiktok.com/@addisfishgame" target="_blank" rel="noopener">TikTok</a>
+              <a href="https://www.youtube.com/@AddisFishGame" target="_blank" rel="noopener">YouTube</a>
+            </div>
+
+            <br>
+            <a class="btn" style="width:100%" href="https://wa.me/251923288359">
+              Message Us on WhatsApp
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logo" style="justify-content:center">
+        <div class="logo-icon">🐠</div>
+        <div>
+          ADDIS FISH GAME
+          <small>AND ACCESSORIES</small>
+        </div>
+      </div>
+
+      <p>Fish Game Machines • Accessories • Spare Parts</p>
+      <p>© <span id="year"></span> Addis Fish Game and Accessories. All Rights Reserved.</p>
+      <p>Made for the Ethiopian Arcade Market 🇪🇹</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float"
+     href="https://wa.me/251923288359?text=Hello%20Addis%20Fish%20Game%20and%20Accessories"
+     target="_blank" rel="noopener">
+    💬 WhatsApp
+  </a>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('show');
+    }
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('show');
+      });
+    });
+
+    function filterProducts(category, button) {
+      document.querySelectorAll('.filter').forEach(item => {
+        item.classList.remove('active');
+      });
+
+      button.classList.add('active');
+
+      document.querySelectorAll('.product-card').forEach(card => {
+        card.style.display =
+          category === 'all' || card.dataset.category === category
+            ? ''
+            : 'none';
+      });
+    }
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
